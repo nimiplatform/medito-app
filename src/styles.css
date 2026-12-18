@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --medito-canvas: #f8f7f4;
+  --medito-surface: #ffffff;
+  --medito-surface-muted: #f2f0ec;
+  --medito-border: #e5e2dc;
+  --medito-text: #161618;
+  --medito-muted: #616066;
+  --medito-accent: #6c5ce7;
+  --medito-accent-hover: #5b4ad6;
+  --medito-accent-soft: #eeecfd;
+  --medito-on-accent: #ffffff;
+  --medito-sage: #2f7d6e;
+  --medito-sage-soft: #e6f4f0;
+  --medito-sand: #8e6c4b;
+  --medito-sand-soft: #f5eee6;
+  --medito-sleep: #4c5296;
+  --medito-sleep-soft: #ebedf9;
+  --medito-danger: #cf3442;
+  --medito-ring-track: #e6e3dd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --medito-canvas: #141416;
+    --medito-surface: #1d1d21;
+    --medito-surface-muted: #26262c;
+    --medito-border: #32323a;
+    --medito-text: #f3f2ef;
+    --medito-muted: #a2a0aa;
+    --medito-accent: #9587f7;
+    --medito-accent-hover: #a79bf9;
+    --medito-accent-soft: rgba(149, 135, 247, 0.16);
+    --medito-on-accent: #141416;
+    --medito-sage: #64c4b1;
+    --medito-sage-soft: rgba(100, 196, 177, 0.14);
+    --medito-sand: #d7b897;
+    --medito-sand-soft: rgba(215, 184, 151, 0.14);
+    --medito-sleep: #a5abef;
+    --medito-sleep-soft: rgba(165, 171, 239, 0.15);
+    --medito-danger: #ff6b73;
+    --medito-ring-track: #2e2e36;
+  }
+}
+
+:root[data-theme="dark"] {
+  --medito-canvas: #141416;
+  --medito-surface: #1d1d21;
+  --medito-surface-muted: #26262c;
+  --medito-border: #32323a;
+  --medito-text: #f3f2ef;
+  --medito-muted: #a2a0aa;
+  --medito-accent: #9587f7;
+  --medito-accent-hover: #a79bf9;
+  --medito-accent-soft: rgba(149, 135, 247, 0.16);
+  --medito-on-accent: #141416;
+  --medito-sage: #64c4b1;
+  --medito-sage-soft: rgba(100, 196, 177, 0.14);
+  --medito-sand: #d7b897;
+  --medito-sand-soft: rgba(215, 184, 151, 0.14);
+  --medito-sleep: #a5abef;
+  --medito-sleep-soft: rgba(165, 171, 239, 0.15);
+  --medito-danger: #ff6b73;
+  --medito-ring-track: #2e2e36;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--medito-canvas);
+  color: var(--medito-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--medito-accent);
+  outline-offset: 2px;
+}

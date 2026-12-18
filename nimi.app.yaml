@@ -1,0 +1,88 @@
+schema_version: 2
+manifest_role: submitted-input
+profile: standalone
+app_id: io.github.nimiplatform.medito
+public_slug: medito
+carriers:
+  - managed-web
+  - web
+locales:
+  en:
+    display_name: Medito
+    summary: Serene, ad-free local-first guided meditation studio, interactive breathing pacer, sleep wind-down timer with synthesized singing-bowl chimes, mindfulness journal, and on-demand AI Meditation Guide with optional voice read-aloud.
+  zh:
+    display_name: Medito 冥想
+    summary: 宁静无广告的本地优先正念冥想应用，内置精选冥想课程、颂钵计时器与环境白噪音、交互式呼吸节拍器、正念日记与连续打卡，以及按需 AI 冥想引导词与可选语音朗读。
+surface_tone: auto
+access_mode: guest-preview
+routing_mode: spa
+app_access:
+  - runtime.consume
+ai_slots:
+  - slot_id: guide
+    capability_contract: text.generate
+    label: AI Meditation Script & Mindfulness Guide
+    description: Generates personalized guided meditation scripts or sleep wind-down visualizations tailored to your current mood, stress trigger, and session length.
+    required: true
+  - slot_id: voice
+    capability_contract: audio.synthesize
+    label: AI Meditation Voice Read-Aloud
+    description: Optional calm Nimi text-to-speech voice narration (WAV) for reading generated guided meditation scripts aloud.
+    required: false
+remote_access:
+  mode: direct
+storage_policy:
+  kind: nimi-mediated-default
+build:
+  output_dir: dist/renderer
+  build_command: pnpm run build
+  test_command: pnpm run test:app
+  targets:
+    desktop-universal:
+      payload_path: dist/renderer
+      runtime_entry: payload/index.html
+      build_command: pnpm run build
+    web:
+      payload_path: dist-web
+      runtime_entry: payload/index.html
+      build_command: pnpm run build:web
+local_development:
+  electron:
+    renderer_origin: http://127.0.0.1:4454
+  web:
+    command: pnpm run dev:web
+    local_port: 4454
+safety_profile:
+  intended_audience: general
+  content_descriptors: []
+  ai:
+    direct_interaction: true
+    interaction_notice: present
+    risk_features: []
+    subject_notice: not-applicable
+    outputs:
+      - modality: text
+        exposure: exportable
+        publication_control: not-applicable
+        in_product_notice: present
+        export_visible_marking: present
+        machine_readable_marking: absent
+      - modality: audio
+        exposure: in-app-only
+        publication_control: not-applicable
+        in_product_notice: present
+        export_visible_marking: not-applicable
+        machine_readable_marking: absent
+  data_practices:
+    publisher_direct_external_network: false
+    telemetry: []
+    third_party_account: none
+    user_content_sharing: none
+    commercial_features: []
+    sensitive_data_categories: []
+  high_impact_decision_uses: []
+metadata:
+  icon: assets/icon.png
+  author: Medito Foundation and contributors; Nimi adaptation contributors
+  homepage_url: https://github.com/nimiplatform/medito-app
+  support_url: https://github.com/nimiplatform/medito-app/issues

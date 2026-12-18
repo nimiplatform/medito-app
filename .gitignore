@@ -1,165 +1,28 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-*.env
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Vite & build outputs
+.vite/
+dist/
+dist-web/
+coverage/
+*.tsbuildinfo
+
+# Nimi local verification & build artifacts
+.nimi/local/
+*.nimi-app.tgz
+*.tar.gz
+
+# Editor & OS files
 .DS_Store
-.atom/
-.buildlog/
-.history
-.svn/
-.idea
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
+Thumbs.db
 .vscode/*
-!.vscode/launch.json
-
-# Visual Studio local preferences
-.vs
-
-# Flutter/Dart/Pub related
-**/doc/api/
-.dart_tool/
-.fvm/
-.flutter-plugins
-.packages
-.pub-cache/
-.pub/
-/build/
-**/android/build/
-/coverage/
-widgetbook/build/
-*.cache.dill.track.dill
-
-# Android related
-**/android/**/gradle-wrapper.jar
-**/android/.gradle
-**/android/captures/
-**/android/gradlew
-**/android/gradlew.bat
-**/android/app/google-services.json
-**/android/local.properties
-**/android/**/GeneratedPluginRegistrant.java
-
-# iOS/XCode related
-**/ios/**/*.mode1v3
-**/ios/**/*.mode2v3
-**/ios/**/*.moved-aside
-**/ios/**/*.pbxuser
-**/ios/**/*.perspectivev3
-**/ios/**/*sync/
-**/ios/**/.sconsign.dblite
-**/ios/**/.tags*
-**/ios/**/.vagrant/
-**/ios/**/DerivedData/
-**/ios/**/Icon?
-**/ios/**/Pods/
-**/ios/**/.symlinks/
-**/ios/**/profile
-**/ios/**/xcuserdata
-**/ios/.generated/
-**/ios/Flutter/App.framework
-**/ios/Flutter/Flutter.framework
-**/ios/Flutter/Generated.xcconfig
-**/ios/Flutter/flutter_export_environment.sh
-**/ios/Flutter/app.flx
-**/ios/Flutter/app.zip
-**/ios/Flutter/flutter_assets/
-**/ios/ServiceDefinitions.json
-**/ios/Runner/GeneratedPluginRegistrant.*
-**/ios/Runner/GoogleService-Info.plist
-
-# Exceptions to above rules.
-!**/ios/**/default.mode1v3
-!**/ios/**/default.mode2v3
-!**/ios/**/default.pbxuser
-!**/ios/**/default.perspectivev3
-!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
-/.flutter-plugins-dependencies
-/.flutter-plugins
-/lib/network/auth.dart
-/ios/Flutter/flutter_export_environment.sh
-gen/
-/android/keystore.properties
-/.vscode
-android/app/meditokey.jks
-**.g.dart
-# Vendored packages ship their generated parts; the app's build_runner
-# doesn't generate them.
-!third_party/**/*.g.dart
-*.freezed.dart
-ios/Flutter/flutter_export_environment.sh
-ios/Runner.xcodeproj/project.pbxproj
-ios/Flutter/AppFrameworkInfo.plist
-android/meditokey.jks
-ios/Runner.xcodeproj/project.pbxproj
-ios/Flutter/AppFrameworkInfo.plist
-android/app/src/google-services.json
-android/app/local.properties
-# firebase.json is tracked — needed for Cloud Functions deployment
-# lib/firebase_options.dart is committed with dummy values for contributors
-# CI overwrites it with real values from secrets.FIREBASE_OPTIONS_DART
-*.symbols
-.prod.json
-.staging.json
-!.mock.json
-**/app/.cxx/**/*configure_fingerprint.bin
-*.bin
-/android/app/.cxx
-/ios/build
-fastlane/keys
-android/fastlane/keys/
-android/fastlane/report.xml
-upload_ios.sh
-build_and_upload_ios.sh
-*.cer
-/dated_apks
-
-# Scripts
-ios_credentials.sh
-
-# Firebase Functions
-firebase/functions/node_modules/
-
-# Claude Code local settings
-.claude/settings.local.json
-.claude/settings.json
-/firebase/functions/build
-/.claude/worktrees
-/android/.kotlin
-
-# Maestro test debug output
-.maestro/debug/
-maestro-debug-ios/
-after-donation-next.png
-player-playing.png
-superwall-paywall.png
-end-screen.png
-paywall-native.png
-paywall-webview.png
-post-upgrade-home.png
-post-upgrade-playing.png
-signed-in-end-screen.png
-stats-before.png
-stats-after.png
-/maestro-debug-ios/.maestro/tests
-/android/build
-/android/build/ios
-/android/build/ios/XCBuildData
-docs/experiments/*
-# Widget Preview related
-.widget_preview/
-
-# Local release adoption snapshot
-/docs/RELEASE_ADOPTION.md
-
-# Prebuilt DevTools assets from the vendored preview package.
-/third_party/device_preview/extension/devtools/build/
+!.vscode/extensions.json
+.idea/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.env
+.env.local
+.env.*.local
