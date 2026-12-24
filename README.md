@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [meditohq/medito-app](https://github.com/meditohq/medito-app)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Medito (Nimi App)
 
 A calm, ad-free, local-first guided meditation studio, interactive breathing pacer, sleep wind-down timer, and mindfulness journal adapted for [Nimi](https://github.com/nimiplatform) from [meditohq/medito-app](https://github.com/meditohq/medito-app).

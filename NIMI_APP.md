@@ -35,4 +35,4 @@ Medito is a calm, ad-free, local-first meditation studio, breathing pacer, and m
 
 ## Help and feedback
 
-Report issues or share suggestions at [Medito Nimi App Issues](https://github.com/nimiplatform/medito-app/issues). Upstream mission and community resources live at [meditofoundation.org](https://meditofoundation.org).
+Report issues or share suggestions on the [Nimi issue tracker](https://github.com/nimiplatform/nimi/issues). Upstream mission and community resources live at [meditofoundation.org](https://meditofoundation.org).
